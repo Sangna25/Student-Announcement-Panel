@@ -1,45 +1,44 @@
 # Student Announcement Panel
 
-A full-stack college portal where students, teachers, and admins can manage announcements and placement opportunities through role-based access.
+A full-stack college portal for managing announcements, placements and user access through student, teacher and administrator roles.
 
-## Features
+## Features by role
 
-* Student, Teacher, and Admin login
-* Role-based authentication
-* View announcements and placements
-* Filter updates by category
-* Teachers can create updates and placements
-* Admin can manage users, edit user details, and delete users
-* PostgreSQL database with session-based authentication
+| Role | Capabilities |
+|---|---|
+| Student | View announcements and placements; filter updates by category |
+| Teacher | Create announcements and placement updates |
+| Admin | Manage users, edit details and delete users |
 
-## Tech Stack
+## Tech stack
 
-* React
-* React Router
-* Node.js
-* Express.js
-* PostgreSQL
-* Passport.js
-* bcryptjs
+| Layer | Technologies |
+|---|---|
+| Frontend | React, React Router, Vite |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL |
+| Authentication | Passport.js, express-session, bcryptjs |
 
-## Project Structure
+## Technical highlights
 
-Student_Announcement_Panel/
+- Role-based access and session authentication.
+- PostgreSQL-backed data and user management.
+- Separate React frontend and Express backend.
 
-* client/
-* server/
+## Project structure
 
-## Run Locally
+- `client/client/` — React frontend
+- `server/` — Express server and database logic
 
-### Server
+## Run locally
+
+Configure a PostgreSQL database and the backend connection settings before starting the server. Run these commands in separate terminals from the repository root:
 
 ```bash
 cd server
 npm install
-npm start
+npm run dev
 ```
-
-### Client
 
 ```bash
 cd client/client
@@ -47,4 +46,6 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173` after starting both the client and server.
+Open the local URL printed by Vite after starting both applications.
+
+Created by [Sangna Patel](https://github.com/Sangna25).
